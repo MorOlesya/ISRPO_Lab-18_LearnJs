@@ -94,3 +94,23 @@
 // console.log(persons);
 // // persons = {name: "Stas"};
 
+console.log(typeof "Text");
+console.log(typeof 42);
+console.log(typeof true);
+console.log(typeof undefined);
+console.log(typeof null);
+console.log(typeof {});
+console.log(typeof []);
+console.log(typeof function() {});
+
+let numberX = null;
+console.log(numberX == null);
+
+
+let newPrice = 19;
+console.log(`Number: ${newPrice}`);
+console.log(`Type: ${typeof newPrice}`);
+
+newPrice = "lala"
+console.log(`Text: ${newPrice}`);
+console.log(`Type: ${typeof newPrice}`);
