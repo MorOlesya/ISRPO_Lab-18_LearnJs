@@ -158,3 +158,13 @@
 // let arr2= [1, 2, 3];
 
 // console.log(arr1 === arr2);
+
+let a2 = 55;
+let b2 = 10;
+
+console.log(a2 + b2)
+console.log(a2 - b2);
+console.log(a2 * b2);
+console.log(a2 / b2);
+
+
